@@ -5,6 +5,9 @@ sd_jwt/test_cases directory. It is intended to be run after changes to the
 library that affect the test cases.
 """
 
+# Copyright 2026 Daniel Fett
+
+# SPDX-License-Identifier: Apache-2.0
 
 import argparse
 import logging
