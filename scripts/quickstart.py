@@ -3,6 +3,8 @@
 
 # Copyright 2026 Andreas Franke, Kurt-Kester Leißering, Karla Friedrichs
 
+# SPDX-License-Identifier: Apache-2.0
+
 import argparse
 import json
 from pathlib import Path

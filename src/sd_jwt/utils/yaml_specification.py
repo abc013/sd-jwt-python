@@ -1,5 +1,7 @@
 # Copyright 2026 Daniel Fett
 
+# SPDX-License-Identifier: Apache-2.0
+
 from sd_jwt.common import SDObj
 import yaml
 import sys
