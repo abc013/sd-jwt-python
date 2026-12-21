@@ -1,5 +1,7 @@
 # Copyright 2026 Andreas Franke, Kurt-Kester Leißering, Karla Friedrichs
 
+# SPDX-License-Identifier: Apache-2.0
+
 from __future__ import annotations
 
 from Crypto.Random import get_random_bytes
